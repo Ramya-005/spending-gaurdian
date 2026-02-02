@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Spending Guardian</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Spending Guardian 💰</h1>
+
+<h3>Set Budget</h3>
+<input type="number" id="budgetInput">
+<button onclick="setBudget()">Save</button>
+
+<h3>Add Expense</h3>
+<input type="number" id="amountInput">
+<button onclick="addExpense()">Add</button>
+
+<p>Total Spent: ₹<span id="totalSpent">0</span></p>
+<p>Remaining: ₹<span id="remaining">0</span></p>
+<p>🔥 Streak: <span id="streak">0</span></p>
+
+<script src="script.js"></script>
+</body>
+</html>
